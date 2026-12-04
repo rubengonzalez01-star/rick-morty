@@ -1,0 +1,5 @@
+body { font-family: system-ui, sans-serif; margin: 20px; }
+table { border-collapse: collapse; width: 100%; }
+th, td { padding: 8px 12px; border-bottom: 1px solid #ddd; text-align: left; }
+tbody tr:nth-child(odd) { background: #f6f6f6; }
+tbody tr:hover { background: #e8f7ee; }
